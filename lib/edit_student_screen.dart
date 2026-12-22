@@ -7,10 +7,10 @@ import 'student_provider.dart';
 class EditStudentScreen extends StatefulWidget {
   final Student? student;
 
-  const EditStudentScreen({Key? key, this.student}) : super(key: key);
+  const EditStudentScreen({super.key, this.student});
 
   @override
-  _EditStudentScreenState createState() => _EditStudentScreenState();
+  State<EditStudentScreen> createState() => _EditStudentScreenState();
 }
 
 class _EditStudentScreenState extends State<EditStudentScreen> {

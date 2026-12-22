@@ -45,6 +45,16 @@ Taken from the running app at `http://localhost:8080`.
 
 `docs/step7_in_memory/` keeps the earlier in-memory versions of `main.dart` and `student_provider.dart`. With those, students are lost on every refresh, which is the problem this lab fixes.
 
+## Quality checks
+
+Run on the final code (Flutter on Windows):
+
+| Check | Result |
+|---|---|
+| `flutter analyze` | **No issues found** |
+| `flutter test` | **All 2 tests passed** |
+| Manual test in Chrome (add, edit, delete, refresh, sort, bad age) | All working, see screenshots |
+
 ## Run it
 
 ```bash

@@ -1,11 +1,12 @@
 // file: lib/home_screen.dart
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'student_model.dart';
 import 'student_provider.dart';
 import 'edit_student_screen.dart';
 
 class HomeScreen extends StatelessWidget {
+  const HomeScreen({super.key});
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -61,8 +62,8 @@ class HomeScreen extends StatelessWidget {
             ),
           );
         },
-        child: Icon(Icons.add),
         tooltip: 'Add Student',
+        child: Icon(Icons.add),
       ),
     );
   }
